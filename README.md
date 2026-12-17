@@ -15,7 +15,7 @@ $installer = (Invoke-WebRequest -UseBasicParsing https://raw.githubusercontent.c
 & ([scriptblock]::Create($installer))
 ```
 
-Rerun the installer to update or repair the installation. Unix selects a writable standard bin directory and prints shell activation instructions when needed. Windows installs under `%LOCALAPPDATA%\PolyFramework\bin` and updates the user PATH. Set `POLY_VERSION` to an exact version (for example `0.1.0-dev` for a published preview) before running the installer to pin a release. Stop running instances of the Windows CLI before replacing the executable.
+Rerun the installer to update or repair the installation. Unix selects a writable standard bin directory and prints shell activation instructions when needed. Windows installs under `%LOCALAPPDATA%\PolyFramework\bin` and updates the user PATH. Set `POLY_VERSION` to an exact version (for example `0.2.0` for this stable release) before running the installer to pin a release. Stop running instances of the Windows CLI before replacing the executable.
 
 ```sh
 poly --version
